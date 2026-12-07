@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: "bundler"
+    directories: ["/"]
+    schedule:
+      interval: "weekly"
+      day: "sunday"
+      timezone: "Asia/Tokyo"
+    cooldown:
+      default-days: 7
+    rebase-strategy: "disabled"
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: "github-actions"
+    directories: ["/"]
+    schedule:
+      interval: "weekly"
+      day: "sunday"
+      timezone: "Asia/Tokyo"
+    cooldown:
+      default-days: 7
+    rebase-strategy: "disabled"
+    open-pull-requests-limit: 10
