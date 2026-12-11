@@ -19,6 +19,7 @@ RSpec.describe GraphQL::KaminariConnection do
     let(:query_type) do
       foo_type = Class.new(GraphQL::Schema::Object) do
         include GraphQL::KaminariConnection
+
         graphql_name 'Foo'
         field :value, 'Int', null: false
 
@@ -172,6 +173,7 @@ RSpec.describe GraphQL::KaminariConnection do
     let(:query_type) do
       foo_type = Class.new(GraphQL::Schema::Object) do
         include GraphQL::KaminariConnection
+
         graphql_name 'Foo'
         field :value, 'Int', null: false
 
@@ -225,6 +227,7 @@ RSpec.describe GraphQL::KaminariConnection do
     let(:query_type) do
       post_type = Class.new(GraphQL::Schema::Object) do
         include GraphQL::KaminariConnection
+
         graphql_name 'Post'
         field :title, 'String', null: false
       end
