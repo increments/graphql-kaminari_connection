@@ -37,7 +37,6 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rubocop', '~> 1.69.2'
   spec.add_development_dependency 'rubocop-rspec', '~> 3.4.0'
   spec.add_development_dependency 'simplecov', '~> 1.3'
-  spec.add_development_dependency 'simplecov_json_formatter', '~> 0.1.4'
   spec.add_development_dependency 'sqlite3', '~> 2.8'
   spec.metadata['rubygems_mfa_required'] = 'true'
 end
